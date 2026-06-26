@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build
+client/dist/
+server/dist/
+
+# Environment files
+.env
+client/.env
+server/.env
+
+# VS Code
+.vscode/
+
+# Logs
+npm-debug.log*

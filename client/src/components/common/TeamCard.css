@@ -1,0 +1,76 @@
+.task-card{
+    background:#0F172A;
+    border:1px solid #334155;
+    border-radius:16px;
+    padding:18px;
+    margin-bottom:16px;
+    cursor:pointer;
+    transition:all .25s ease;
+}
+
+.task-card:hover{
+    transform:translateY(-3px);
+    border-color:#6366F1;
+    box-shadow:0 10px 25px rgba(99,102,241,.18);
+}
+
+.task-card h4{
+    color:#F8FAFC;
+    font-size:16px;
+    font-weight:600;
+    line-height:1.5;
+    margin-bottom:18px;
+}
+
+.task-priority{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    background:rgba(245,158,11,.12);
+    color:#F59E0B;
+
+    padding:6px 12px;
+
+    border-radius:999px;
+
+    font-size:13px;
+    font-weight:600;
+
+    margin-bottom:18px;
+}
+
+.task-footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.task-date{
+    display:flex;
+    align-items:center;
+    gap:6px;
+
+    color:#94A3B8;
+
+    font-size:13px;
+}
+
+.task-avatar{
+    width:34px;
+    height:34px;
+
+    border-radius:50%;
+
+    background:#6366F1;
+
+    color:#FFFFFF;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-weight:700;
+
+    font-size:14px;
+}

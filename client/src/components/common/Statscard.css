@@ -1,0 +1,83 @@
+.stats-card{
+
+    background:#1E293B;
+
+    border:1px solid #334155;
+
+    border-radius:18px;
+
+    padding:24px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    transition:.25s ease;
+
+    cursor:default;
+
+    min-height:120px;
+
+}
+
+.stats-card:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#6366F1;
+
+    box-shadow:0 10px 30px rgba(99,102,241,.18);
+
+}
+
+.stats-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:white;
+
+    font-size:24px;
+
+    flex-shrink:0;
+
+}
+
+.stats-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.stats-info span{
+
+    color:#94A3B8;
+
+    font-size:14px;
+
+    margin-bottom:8px;
+
+}
+
+.stats-info h2{
+
+    color:#F8FAFC;
+
+    font-size:34px;
+
+    font-weight:700;
+
+}

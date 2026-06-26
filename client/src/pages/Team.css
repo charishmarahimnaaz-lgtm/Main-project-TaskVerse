@@ -1,0 +1,82 @@
+/* Team page styles - TaskVerse dark theme */
+.team-page{ padding:24px }
+.team-header{ margin-bottom:12px }
+.team-header .page-subtitle{ color:#94A3B8; font-size:15px; margin:0 }
+
+.team-lead{ margin-top:18px }
+.team-table{ margin-top:18px; display:flex; flex-direction:column; gap:12px }
+.team-table-head,
+.team-row{
+  display:grid;
+  grid-template-columns: 92px minmax(220px,2fr) 110px 110px minmax(240px,1.4fr);
+  gap:16px;
+  align-items:center;
+}
+.team-table-head{
+  color:#94A3B8;
+  font-size:13px;
+  text-transform: uppercase;
+  letter-spacing:1px;
+  padding:0 8px;
+}
+.team-row{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding:16px;
+  border-radius:12px;
+  border:1px solid rgba(148,163,184,0.03);
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+.team-row:hover{
+  box-shadow: 0 10px 20px rgba(2,6,23,0.5);
+  border-color: rgba(148,163,184,0.1);
+}
+.avatar-cell,
+.name-cell,
+.stat-cell,
+.email-cell{
+  display:flex;
+  align-items:center;
+}
+.avatar-cell{ justify-content:flex-start }
+.team-table .avatar{ width:64px; height:64px; border-radius:16px; display:grid; place-items:center; font-weight:700; background: linear-gradient(135deg,#6366F1,#7C3AED); color:white }
+.name-cell{ gap:12px; flex-direction:column; display:flex }
+.name-cell h3{ margin:0; color:#E6EEF8; font-size:16px }
+.role-badge{ background:#0f172a; color:#CBD5E1; padding:6px 10px; border-radius:10px; font-size:13px; display:inline-flex; align-items:center }
+.stat-cell{ flex-direction:column; display:flex; align-items:flex-start }
+.stat-num{ font-weight:800; color:#E6EEF8; font-size:18px }
+.stat-label{ color:#94A3B8; font-size:13px }
+.email-cell{ justify-content:flex-start; color:#94A3B8; font-size:13px; word-break: break-word }
+
+.team-members{ margin-top:22px }
+.team-members h2{ color:#E6EEF8; margin-bottom:10px }
+.empty-state{ padding:20px; border-radius:12px; background:#111827; color:#94A3B8; border:1px solid rgba(148,163,184,0.03) }
+
+@media (max-width:900px){
+  .team-table-head,
+  .team-row{
+    grid-template-columns: 80px minmax(180px,2fr) 100px 100px minmax(180px,1.2fr);
+  }
+}
+
+@media (max-width:720px){
+  .team-table-head,
+  .team-row{
+    grid-template-columns: 72px 1.2fr 90px 90px 1.2fr;
+  }
+}
+
+@media (max-width:620px){
+  .team-table-head,
+  .team-row{
+    grid-template-columns: 1fr;
+  }
+  .team-table-head{ display:none }
+  .team-row{ padding:14px }
+  .avatar-cell,
+  .name-cell,
+  .stat-cell,
+  .email-cell{ width:100%; }
+  .name-cell{ gap:6px }
+}
+
+@media (max-width:620px){ .lead-card{ flex-direction:column; align-items:flex-start } .lead-right{ width:100%; display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-start } .member-right{ width:100%; justify-content:flex-start } .member-row{ flex-direction:column; align-items:flex-start } .member-contact{ text-align:left; min-width: auto } }

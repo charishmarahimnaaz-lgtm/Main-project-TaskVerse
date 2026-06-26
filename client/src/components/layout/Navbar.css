@@ -1,0 +1,181 @@
+.navbar {
+    height: 70px;
+    background: #0F172A;
+    border-bottom: 1px solid #1E293B;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 28px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-left h2 {
+    color: #F8FAFC;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: transparent;
+
+    color: #94A3B8;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+
+    transition: all .25s ease;
+
+    position: relative;
+
+    font-size: 18px;
+}
+
+.icon-btn:hover {
+    background: rgba(99,102,241,.12);
+    color: #FFFFFF;
+}
+
+.notification-btn {
+    position: relative;
+}
+
+.notification-dot {
+    position: absolute;
+
+    top: 10px;
+    right: 10px;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #EF4444;
+
+    border: 2px solid #0F172A;
+}
+
+.profile-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    cursor: pointer;
+
+    position: relative;
+}
+
+.navbar .avatar {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg,#6366F1,#7C3AED);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+
+    font-weight: 700;
+
+    font-size: 15px;
+
+    box-shadow: 0 6px 18px rgba(99,102,241,.25);
+}
+
+.chevron {
+    color: #94A3B8;
+    transition: .25s;
+}
+
+.profile-wrapper:hover .chevron {
+    color: white;
+}
+
+.profile-menu {
+    position: absolute;
+
+    top: 62px;
+    right: 0;
+
+    width: 220px;
+
+    background: #1E293B;
+
+    border: 1px solid #334155;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 20px 45px rgba(0,0,0,.40);
+
+    z-index: 999;
+}
+
+.profile-header {
+    padding: 18px;
+    border-bottom: 1px solid #334155;
+}
+
+.profile-header h4 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.profile-header p {
+    color: #94A3B8;
+    font-size: 13px;
+}
+
+.logout-btn {
+    width: 100%;
+
+    padding: 15px 18px;
+
+    background: transparent;
+
+    border: none;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    cursor: pointer;
+
+    color: #CBD5E1;
+
+    font-size: 14px;
+
+    transition: .25s;
+}
+
+.logout-btn:hover {
+    background: rgba(239,68,68,.10);
+    color: #EF4444;
+}

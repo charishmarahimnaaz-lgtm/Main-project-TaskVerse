@@ -1,0 +1,69 @@
+.board-page{
+
+    padding:8px 0 0;
+
+}
+
+.board-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:24px;
+}
+
+.board-header h1{
+    color:#F8FAFC;
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+.board-header p{
+    color:#94A3B8;
+}
+
+.new-task-btn{
+    background:#6366F1;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.25s;
+}
+
+.new-task-btn:hover{
+    background:#4F46E5;
+    transform:translateY(-2px);
+}
+
+.board-columns{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.board-column{
+    background:#1E293B;
+    border:1px solid #334155;
+    border-radius:18px;
+    min-height:520px;
+    padding:20px;
+}
+
+.column-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.column-header h3{
+    color:#F8FAFC;
+}
+
+.column-header span{
+    color:#94A3B8;
+    font-size:14px;
+}
